@@ -1,0 +1,20 @@
+{
+  "platform": "make.fun",
+  "competition_slug": "diff-speed-01-run-20261126",
+  "competition_title": "Diff two texts faster, 27 November 2026",
+  "runtime": {
+    "node": ">=22.18.0",
+    "module_format": "ESM",
+    "entrypoint": "main.ts",
+    "solver": "solve.js",
+    "dependencies": []
+  },
+  "license": "MIT",
+  "validation": {
+    "official_practice_cases_passed": 4,
+    "official_practice_cases_total": 4,
+    "deterministic_regrade_reproduced": true,
+    "additional_differential_inputs": 3100,
+    "final_scored_set_tested": false
+  }
+}

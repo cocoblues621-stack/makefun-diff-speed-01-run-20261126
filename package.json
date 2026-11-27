@@ -1,0 +1,13 @@
+{
+  "name": "diff-two-texts-faster",
+  "version": "1.0.0",
+  "description": "A dependency-free makefun-diff 1.0.0-compatible line diff implementation",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "test": "node test/smoke.mjs"
+  }
+}
